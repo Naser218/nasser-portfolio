@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<script>(function(){var l=localStorage.getItem('site-lang')||'en';document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n-title="csd.title">Case Study: Maintenance Management System | Nasser Abuhajar</title>
+<meta name="description" content="Case study: how a Maintenance Management System replaced manual tracking with a digital, auditable process.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="mark">NA</span>
+      <span data-i18n="meta.brand">Nasser Abuhajar</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+      <a href="projects.html" data-i18n="nav.projects">Projects</a>
+      <a href="case-studies.html" data-i18n="nav.caseStudies">Case Studies</a>
+      <a href="certifications.html" data-i18n="nav.certifications">Certifications</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-toggle" type="button">العربية</button>
+      <button class="nav-toggle" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <p class="breadcrumb"><a href="case-studies.html" data-i18n="csd.breadcrumb">Case Studies</a> / <span data-i18n="csd.heading">Maintenance Management System</span></p>
+    <h1 data-i18n="csd.heading">Maintenance Management System</h1>
+    <p data-i18n="csd.subheading">How a structured digital system replaced manual maintenance tracking and improved equipment reliability.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:880px;">
+
+    <div class="cs-meta reveal">
+      <span data-i18n="csd.meta1">Industry: Operations / Facilities</span>
+      <span data-i18n="csd.meta2">Role: Systems Developer</span>
+      <span data-i18n="csd.meta3">Duration: 3 Months</span>
+    </div>
+
+    <nav class="cs-toc reveal">
+      <a href="#problem" data-i18n="csd.toc1">Business Problem</a>
+      <a href="#analysis" data-i18n="csd.toc2">Business Analysis</a>
+      <a href="#requirements" data-i18n="csd.toc3">Requirements</a>
+      <a href="#solution" data-i18n="csd.toc4">Solution</a>
+      <a href="#design" data-i18n="csd.toc5">System Design</a>
+      <a href="#database" data-i18n="csd.toc6">Database</a>
+      <a href="#results" data-i18n="csd.toc7">Results</a>
+      <a href="#screenshots" data-i18n="csd.toc8">Screenshots</a>
+      <a href="#lessons" data-i18n="csd.toc9">Lessons Learned</a>
+    </nav>
+
+    <div id="problem" class="cs-section reveal">
+      <h2><span class="num">1</span><span data-i18n="csd.s1.title">Business Problem</span></h2>
+      <p data-i18n="csd.s1.p1">Maintenance work at the organization was tracked using paper work orders and scattered spreadsheets. Technicians received verbal or handwritten assignments, supervisors had no real-time view of work status, and there was no reliable history of what maintenance had been performed on which equipment. This led to repeated breakdowns of the same equipment, missed preventive maintenance, and no way to measure technician workload or response time.</p>
+      <ul>
+        <li data-i18n="csd.s1.li1">No centralized record of maintenance requests or work orders</li>
+        <li data-i18n="csd.s1.li2">No visibility into the status of ongoing maintenance work</li>
+        <li data-i18n="csd.s1.li3">Preventive maintenance schedules were tracked manually and often missed</li>
+        <li data-i18n="csd.s1.li4">No historical data to support decisions on equipment replacement or repair</li>
+      </ul>
+    </div>
+
+    <div id="analysis" class="cs-section reveal">
+      <h2><span class="num">2</span><span data-i18n="csd.s2.title">Business Analysis</span></h2>
+      <p data-i18n="csd.s2.p1">Before designing any screen, I spent time with maintenance supervisors and technicians to understand how work actually moved through the department — from the moment a fault was reported to the moment it was resolved and closed. I mapped the existing process, identified where information was lost or delayed, and clarified who needed to see what information, and when.</p>
+      <ul>
+        <li data-i18n="csd.s2.li1">Requests came through multiple informal channels (phone calls, paper notes, verbal handovers)</li>
+        <li data-i18n="csd.s2.li2">Supervisors spent significant time manually compiling status updates for management</li>
+        <li data-i18n="csd.s2.li3">Preventive maintenance relied on a single person remembering due dates</li>
+        <li data-i18n="csd.s2.li4">There was no equipment-level history to inform repair-vs-replace decisions</li>
+      </ul>
+    </div>
+
+    <div id="requirements" class="cs-section reveal">
+      <h2><span class="num">3</span><span data-i18n="csd.s3.title">Requirements</span></h2>
+      <p data-i18n="csd.s3.p1">Based on the analysis, the system needed to cover the full maintenance lifecycle while remaining simple enough for daily use by technicians in the field.</p>
+      <ul>
+        <li data-i18n="csd.s3.li1">Centralized request and work order logging, accessible to all relevant staff</li>
+        <li data-i18n="csd.s3.li2">Ability to assign work orders to technicians and track status in real time</li>
+        <li data-i18n="csd.s3.li3">Preventive maintenance scheduling with automated reminders</li>
+        <li data-i18n="csd.s3.li4">Equipment history log linking every work order to a specific asset</li>
+        <li data-i18n="csd.s3.li5">Reporting on response time, completion rate, and technician workload</li>
+        <li data-i18n="csd.s3.li6">Role-based access for technicians, supervisors, and management</li>
+      </ul>
+    </div>
+
+    <div id="solution" class="cs-section reveal">
+      <h2><span class="num">4</span><span data-i18n="csd.s4.title">Solution</span></h2>
+      <p data-i18n="csd.s4.p1">I designed and built a Maintenance Management System that digitizes the full maintenance lifecycle — from request submission to work order assignment, execution, and closure. The system gives supervisors a real-time dashboard of all maintenance activity, automates preventive maintenance scheduling, and builds a permanent, searchable history for every piece of equipment.</p>
+      <ul>
+        <li data-i18n="csd.s4.li1">Web-based work order system accessible from any department</li>
+        <li data-i18n="csd.s4.li2">Automatic notifications for new requests, assignments, and overdue preventive maintenance</li>
+        <li data-i18n="csd.s4.li3">Equipment profiles showing full maintenance history in one place</li>
+        <li data-i18n="csd.s4.li4">Dashboards and reports for supervisors and management</li>
+      </ul>
+    </div>
+
+    <div id="design" class="cs-section reveal">
+      <h2><span class="num">5</span><span data-i18n="csd.s5.title">System Design</span></h2>
+      <p data-i18n="csd.s5.p1">The system follows a layered architecture that separates the request and work order workflow, the preventive maintenance scheduling engine, and the reporting layer, with role-based access control governing what each user type can see and do.</p>
+      <ul>
+        <li data-i18n="csd.s5.li1">Request Intake — fault reporting and request logging</li>
+        <li data-i18n="csd.s5.li2">Work Order Management — assignment, status tracking, and closure</li>
+        <li data-i18n="csd.s5.li3">Preventive Maintenance Scheduler — recurring tasks and automated reminders</li>
+        <li data-i18n="csd.s5.li4">Equipment Registry — asset profiles and maintenance history</li>
+        <li data-i18n="csd.s5.li5">Reporting &amp; Dashboards — operational and management views</li>
+        <li data-i18n="csd.s5.li6">User &amp; Role Management — access control by role</li>
+      </ul>
+    </div>
+
+    <div id="database" class="cs-section reveal">
+      <h2><span class="num">6</span><span data-i18n="csd.s6.title">Database</span></h2>
+      <p data-i18n="csd.s6.p1">At the core of the system is a relational database designed around four main entities: Equipment, Work Orders, Maintenance History, and Users. Each work order is linked to a specific piece of equipment and technician, which allows accurate tracking of cost, time, and recurrence at the asset level.</p>
+      <p data-i18n="csd.s6.p2">The schema was normalized to avoid data duplication, with referential integrity enforced between equipment, work orders, and history records, and indexing applied to the fields used most often in reporting and search.</p>
+    </div>
+
+    <div id="results" class="cs-section reveal">
+      <h2><span class="num">7</span><span data-i18n="csd.s7.title">Results</span></h2>
+      <p data-i18n="csd.s7.p1">Following deployment, the maintenance department moved from informal, paper-based tracking to a fully digital, auditable process. Figures below are illustrative and should be updated with your actual measured results.</p>
+      <div class="cs-results-grid">
+        <div class="cs-result">
+          <div class="num" data-i18n="csd.s7.num1">↓ Downtime</div>
+          <div class="label" data-i18n="csd.s7.label1">Reduced equipment downtime</div>
+        </div>
+        <div class="cs-result">
+          <div class="num" data-i18n="csd.s7.num2">↑ PM Completion</div>
+          <div class="label" data-i18n="csd.s7.label2">Preventive maintenance completed on schedule</div>
+        </div>
+        <div class="cs-result">
+          <div class="num" data-i18n="csd.s7.num3">100%</div>
+          <div class="label" data-i18n="csd.s7.label3">Work orders centrally tracked</div>
+        </div>
+        <div class="cs-result">
+          <div class="num" data-i18n="csd.s7.num4">Faster</div>
+          <div class="label" data-i18n="csd.s7.label4">Average response time</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="screenshots" class="cs-section reveal">
+      <h2><span class="num">8</span><span data-i18n="csd.s8.title">Screenshots</span></h2>
+      <p data-i18n="csd.s8.p1">Replace the placeholders below with real screenshots of the system once available.</p>
+      <div class="shot-grid">
+        <div class="shot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 18"/></svg><span data-i18n="csd.s8.shot1">Dashboard Overview</span></div>
+        <div class="shot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 18"/></svg><span data-i18n="csd.s8.shot2">Work Order Details</span></div>
+        <div class="shot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 18"/></svg><span data-i18n="csd.s8.shot3">Equipment History</span></div>
+        <div class="shot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 18"/></svg><span data-i18n="csd.s8.shot4">Preventive Maintenance Calendar</span></div>
+      </div>
+    </div>
+
+    <div id="lessons" class="cs-section reveal">
+      <h2><span class="num">9</span><span data-i18n="csd.s9.title">Lessons Learned</span></h2>
+      <p data-i18n="csd.s9.p1">Building this system reinforced a principle I now apply to every project: the biggest gains rarely come from advanced features — they come from making the basics reliable. A clear work order, a visible status, and dependable reminders solved most of the original problem.</p>
+      <ul>
+        <li data-i18n="csd.s9.li1">Early, continuous involvement of technicians improved adoption far more than training sessions did</li>
+        <li data-i18n="csd.s9.li2">A simple, reliable preventive maintenance reminder had more impact than advanced analytics</li>
+        <li data-i18n="csd.s9.li3">Equipment history became one of the most valued features, beyond what was originally requested</li>
+        <li data-i18n="csd.s9.li4">Designing for the people who use the system daily is as important as designing for management reporting</li>
+      </ul>
+    </div>
+
+    <div class="btn-row reveal" style="justify-content:center;margin-top:8px;">
+      <a href="case-studies.html" class="btn btn-outline" data-i18n="csd.breadcrumb">Case Studies</a>
+      <a href="contact.html" class="btn btn-primary" data-i18n="cta.btn">Contact Me</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3 data-i18n="meta.brand">Nasser Abuhajar</h3>
+        <p data-i18n="footer.tagline">Systems Developer &amp; Digital Transformation Specialist building practical, reliable business solutions.</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/nasser-abu-hajar-779364417" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11">in</text></svg></a>
+          <a href="https://github.com/your-username" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="10">{ }</text></svg></a>
+          <a href="mailto:naserabuhajar@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13A1.5 1.5 0 0 1 20.5 20h-17A1.5 1.5 0 0 1 2 18.5v-13zm2.2.3 7.4 5.6a.7.7 0 0 0 .8 0l7.4-5.6H4.2z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.quicklinks">Quick Links</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="case-studies.html" data-i18n="nav.caseStudies">Case Studies</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.connect">Connect</h4>
+        <ul>
+          <li><a href="certifications.html" data-i18n="nav.certifications">Certifications</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.rights">© {year} Nasser Abuhajar. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
